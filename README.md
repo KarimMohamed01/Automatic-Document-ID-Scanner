@@ -20,8 +20,8 @@ Hand-written DLT homography matches `cv2.getPerspectiveTransform` to 1e-11. The 
 ## How to run
 
 ```bash
-git clone https://github.com/KarimMohamed01/p01-document-scanner
-cd p01-document-scanner
+git clone https://github.com/KarimMohamed01/Automatic-Document-ID-Scanner
+cd Automatic-Document-ID-Scanner
 pip install -r requirements.txt
 python scanner.py photos/ --debug                           # scan a folder, save every stage to output/debug/
 python scanner.py photos/ --size a4 --pdf notes.pdf --ocr   # true A4 scans + searchable PDF
