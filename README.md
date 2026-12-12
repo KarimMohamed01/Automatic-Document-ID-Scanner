@@ -84,4 +84,4 @@ Python · OpenCV · NumPy · Tesseract: CSE381 Computer Vision, MSA University
 
 ## License
 
-MIT
+[MIT](LICENSE) © 2026 Karim Mohamed
