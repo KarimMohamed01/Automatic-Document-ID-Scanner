@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Photos, datasets and generated results
+photos/
+data/
+output/
+output_*/
+results/
+*.HEIC
+*.heic
+*.pdf
+corners.csv
+
+# Large media
+*.mp4
+*.mov
+*.zip
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
