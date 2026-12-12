@@ -1,0 +1,8 @@
+# exact versions this project was tested with
+opencv-python==5.0.0.93
+numpy==2.5.3
+pillow==13.0.0
+pillow-heif==1.9.0      # iPhone .HEIC photos
+matplotlib==3.11.2      # notebook figures
+pytesseract==0.3.13     # searchable PDF (also needs the Tesseract program: apt install tesseract-ocr tesseract-ocr-ara)
+pypdf==6.17.0
