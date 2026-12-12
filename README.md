@@ -2,7 +2,7 @@
 
 **CSE381 Computer Vision · Project 1 (Tier 1)** turns an angled phone photo of a page or ID card into a flat, clean scan, like CamScanner, using only classical computer vision (no deep learning). It finds the 4 page corners automatically, rectifies the page with a hand-written DLT homography, and gives it a "scanned" look with adaptive thresholding. It reads iPhone HEIC photos and can batch a whole folder into one searchable PDF (Arabic + English OCR).
 
-![demo](sample/demo.gif)
+![demo](demo.gif)
 
 ## Result
 
@@ -14,13 +14,13 @@
 
 Hand-written DLT homography matches `cv2.getPerspectiveTransform` to 1e-11. The 32 scans were combined into one searchable 32-page PDF in about 2 s of OCR per page.
 
-![stages on a real photo](docs/real_photo_stages.jpg)
+![stages on a real photo](real_photo_stages.jpg)
 *Detected corners → text removed by morphological closing → Canny edges → final scan.*
 
 ## How to run
 
 ```bash
-git clone https://github.com/<username>/p01-document-scanner
+git clone https://github.com/KarimMohamed01/p01-document-scanner
 cd p01-document-scanner
 pip install -r requirements.txt
 python scanner.py photos/ --debug                           # scan a folder, save every stage to output/debug/
